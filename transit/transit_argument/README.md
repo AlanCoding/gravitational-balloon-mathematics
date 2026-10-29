@@ -37,6 +37,7 @@ From the repository root:
 ~/venvs/gb/bin/python transit_argument/scripts/compute_thermal_bounds.py
 ~/venvs/gb/bin/python transit_argument/scripts/compute_vacuum_lattice.py
 ~/venvs/gb/bin/python transit_argument/scripts/compute_space_city_mobility.py
+~/venvs/gb/bin/python transit_argument/scripts/write_space_city_trip_stories.py
 ~/venvs/gb/bin/python transit_argument/scripts/build_project_summary.py
 ```
 
@@ -63,6 +64,8 @@ If you want to re-download transit raw inputs:
 - Space-city mobility summary: `outputs/tables/space_city_trip_summary.csv`
 - Space-city vehicle tiers: `outputs/tables/space_city_tiers.csv`
 - Atmosphere channel thermal check: `outputs/tables/space_city_atmosphere_channel_thermal.csv`
+- Atmosphere trip-story segments: `outputs/tables/space_city_trip_story_segments_atmosphere.csv`
+- Atmosphere trip stories: `outputs/diagnostics/space_city_trip_stories_atmosphere.md`
 - Space-city plot: `outputs/plots/space_city_reachable_population_vs_time.png`
 - Cross-project summary: `outputs/tables/project_summary.csv`
 
@@ -94,3 +97,4 @@ This is intentionally not a timetable-accurate GTFS router. It is a transparent 
 - Reach curves are computed from a representative central origin, which is a reasonable proxy in a regular lattice city.
 - Transfer penalties are hand-wavy but anchored to Earth metro interchange behavior and kept explicit in the config and outputs.
 - The atmosphere case also includes a one-channel thermal check using the waste heat from one full line of adjacent habitats and the air mass flow through a square channel.
+- The atmosphere case now also has person-scale trip stories with explicit house walk, elevator, access-tunnel shuttle, network ride, transfers, and destination-side mirror legs.

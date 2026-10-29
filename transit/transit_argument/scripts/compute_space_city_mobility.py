@@ -44,12 +44,28 @@ def main() -> None:
                 {"category": case_key, "name": "people_per_node", "value": case["people_per_node"], "notes": ""},
                 {"category": case_key, "name": "grid_shape", "value": "x".join(str(v) for v in case["grid_shape"]), "notes": ""},
                 {"category": case_key, "name": "cell_spacing_m", "value": case["cell_spacing_m"], "notes": ""},
+                {"category": case_key, "name": "tube_radius_m", "value": case.get("tube_radius_m", ""), "notes": ""},
+                {
+                    "category": case_key,
+                    "name": "residential_area_m2_per_person",
+                    "value": case.get("residential_area_m2_per_person", ""),
+                    "notes": "",
+                },
                 {"category": case_key, "name": "access_time_min", "value": case["access_time_min"], "notes": ""},
                 {"category": case_key, "name": "egress_time_min", "value": case["egress_time_min"], "notes": ""},
                 {"category": case_key, "name": "transfer_time_min", "value": case["transfer_time_min"], "notes": ""},
             ]
         )
         if case_key == "atmosphere":
+            for story_key, story_value in case["story_access"].items():
+                assumptions_rows.append(
+                    {
+                        "category": case_key,
+                        "name": f"story_access_{story_key}",
+                        "value": story_value if not isinstance(story_value, str) else "",
+                        "notes": story_value if isinstance(story_value, str) else "",
+                    }
+                )
             for channel_key, channel_value in case["thermal_channel"].items():
                 assumptions_rows.append(
                     {

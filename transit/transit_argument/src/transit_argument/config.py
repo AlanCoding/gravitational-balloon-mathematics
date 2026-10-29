@@ -160,6 +160,23 @@ SPACE_CITY_ASSUMPTIONS = {
         "transfer_time_min": 5.0,
         "bucket_minutes": 5,
         "max_bucket_minutes": 240,
+        "tube_radius_m": 250.0,
+        "residential_area_m2_per_person": 1_000.0,
+        "story_access": {
+            "elevator_cores_per_tube": 48,
+            "walk_speed_m_s": 1.35,
+            "elevator_speed_m_s": 12.0,
+            "elevator_acceleration_m_s2": 1.2,
+            "elevator_boarding_time_s": 20.0,
+            "access_tunnel_length_m": 300.0,
+            "access_shuttle_speed_m_s": 15.0,
+            "access_shuttle_acceleration_m_s2": 1.0,
+            "access_shuttle_boarding_time_s": 20.0,
+            "notes": (
+                "Low-density housing inside a 250 m-radius tube. Residents walk to one of many elevator cores, "
+                "ride inward to the zero-g hub, then take a small access shuttle through a tunnel to the wider-atmosphere transit station."
+            ),
+        },
         "thermal_channel": {
             "channel_width_m": 1_000.0,
             "channel_height_m": 1_000.0,

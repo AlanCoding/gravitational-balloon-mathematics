@@ -41,6 +41,16 @@ class MobilityCase:
     pod_notes: str | None = None
 
 
+@dataclass(frozen=True)
+class TripLeg:
+    order: int
+    category: str
+    description: str
+    distance_m: float
+    duration_min: float
+    extra: str = ""
+
+
 def trapezoid_motion(distance_m: float, max_speed_m_s: float, acceleration_m_s2: float) -> tuple[float, float]:
     if distance_m <= 0:
         return 0.0, 0.0
@@ -52,6 +62,59 @@ def trapezoid_motion(distance_m: float, max_speed_m_s: float, acceleration_m_s2:
     cruise_distance = distance_m - accel_distance
     motion_time_s = 2.0 * max_speed_m_s / acceleration_m_s2 + cruise_distance / max_speed_m_s
     return motion_time_s, max_speed_m_s
+
+
+def central_origin(case: MobilityCase) -> tuple[int, int, int]:
+    return tuple(size // 2 for size in case.grid_shape)
+
+
+def _ordered_tiers(case: MobilityCase) -> list[TierSpec]:
+    return sorted(case.tiers, key=lambda tier: tier.cell_span, reverse=True)
+
+
+def decompose_axis_segments(case: MobilityCase, delta: int, axis_name: str) -> list[dict[str, object]]:
+    segments: list[dict[str, object]] = []
+    remainder = delta
+    for tier in _ordered_tiers(case):
+        segment_units = remainder // tier.cell_span
+        if segment_units <= 0:
+            continue
+        distance_m = segment_units * tier.cell_span * case.cell_spacing_m
+        duration_s, peak_speed_m_s = trapezoid_motion(distance_m, tier.max_speed_m_s, tier.acceleration_m_s2)
+        segments.append(
+            {
+                "axis": axis_name,
+                "tier": tier,
+                "cell_count": segment_units * tier.cell_span,
+                "segment_count": segment_units,
+                "distance_m": distance_m,
+                "duration_min": duration_s / 60.0,
+                "peak_speed_m_s": peak_speed_m_s,
+            }
+        )
+        remainder -= segment_units * tier.cell_span
+    return segments
+
+
+def route_segments_for_destination(case: MobilityCase, destination: tuple[int, int, int]) -> list[dict[str, object]]:
+    origin = central_origin(case)
+    deltas = [abs(destination[index] - origin[index]) for index in range(3)]
+    axis_names = ["x", "y", "z"]
+    segments: list[dict[str, object]] = []
+    for axis_name, delta in zip(axis_names, deltas):
+        if delta <= 0:
+            continue
+        segments.extend(decompose_axis_segments(case, delta=delta, axis_name=axis_name))
+    return segments
+
+
+def total_route_time_min(case: MobilityCase, destination: tuple[int, int, int]) -> float:
+    segments = route_segments_for_destination(case, destination)
+    if not segments:
+        return 0.0
+    motion_min = sum(float(segment["duration_min"]) for segment in segments)
+    transfer_min = max(0, len(segments) - 1) * case.transfer_time_min
+    return case.access_time_min + case.egress_time_min + motion_min + transfer_min
 
 
 def _axis_lookup(max_delta: int, case: MobilityCase) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -231,7 +294,7 @@ def _occupancy_mask(case: MobilityCase) -> np.ndarray:
 
 def compute_case_outputs(case: MobilityCase, bucket_minutes: int, max_bucket_minutes: int) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     dims = case.grid_shape
-    origin = tuple(size // 2 for size in dims)
+    origin = central_origin(case)
     occupancy = _occupancy_mask(case)
 
     axis_motion: list[np.ndarray] = []
@@ -395,3 +458,209 @@ def build_space_city_outputs(cases: list[MobilityCase], bucket_minutes: int, max
     combined_tiers = pd.concat(tiers, ignore_index=True)
     write_dataframe(TABLE_DIR / "space_city_tiers.csv", combined_tiers)
     write_space_city_plot(curves, PLOT_DIR / "space_city_reachable_population_vs_time")
+
+
+def build_atmosphere_story_legs(
+    case: MobilityCase,
+    raw_case: dict[str, object],
+    destination: tuple[int, int, int],
+    destination_name: str,
+) -> tuple[list[TripLeg], dict[str, object]]:
+    access = raw_case["story_access"]
+    tube_radius_m = float(raw_case["tube_radius_m"])
+    residential_area_m2_per_person = float(raw_case["residential_area_m2_per_person"])
+    people_per_node = float(raw_case["people_per_node"])
+    elevator_cores_per_tube = int(access["elevator_cores_per_tube"])
+    walk_speed_m_s = float(access["walk_speed_m_s"])
+    elevator_speed_m_s = float(access["elevator_speed_m_s"])
+    elevator_acceleration_m_s2 = float(access["elevator_acceleration_m_s2"])
+    elevator_boarding_time_s = float(access["elevator_boarding_time_s"])
+    access_tunnel_length_m = float(access["access_tunnel_length_m"])
+    access_shuttle_speed_m_s = float(access["access_shuttle_speed_m_s"])
+    access_shuttle_acceleration_m_s2 = float(access["access_shuttle_acceleration_m_s2"])
+    access_shuttle_boarding_time_s = float(access["access_shuttle_boarding_time_s"])
+
+    total_residential_area_m2 = residential_area_m2_per_person * people_per_node
+    service_area_per_core_m2 = total_residential_area_m2 / elevator_cores_per_tube
+    equivalent_service_radius_m = math.sqrt(service_area_per_core_m2 / math.pi)
+    average_house_walk_m = 2.0 * equivalent_service_radius_m / 3.0
+
+    elevator_motion_s, elevator_peak_m_s = trapezoid_motion(
+        distance_m=tube_radius_m,
+        max_speed_m_s=elevator_speed_m_s,
+        acceleration_m_s2=elevator_acceleration_m_s2,
+    )
+    access_shuttle_motion_s, access_shuttle_peak_m_s = trapezoid_motion(
+        distance_m=access_tunnel_length_m,
+        max_speed_m_s=access_shuttle_speed_m_s,
+        acceleration_m_s2=access_shuttle_acceleration_m_s2,
+    )
+
+    legs: list[TripLeg] = []
+    order = 1
+    legs.append(
+        TripLeg(
+            order=order,
+            category="first_mile",
+            description=f"Leave home in the origin tube and walk to the nearest elevator core for the {destination_name} trip.",
+            distance_m=average_house_walk_m,
+            duration_min=average_house_walk_m / walk_speed_m_s / 60.0,
+            extra=f"{elevator_cores_per_tube} elevator cores serve about {people_per_node:.0f} residents in this tube.",
+        )
+    )
+    order += 1
+    legs.append(
+        TripLeg(
+            order=order,
+            category="first_mile",
+            description="Board the seated radial elevator and ride from the 1 g residential rim inward to the zero-g hub.",
+            distance_m=tube_radius_m,
+            duration_min=(elevator_boarding_time_s + elevator_motion_s) / 60.0,
+            extra=f"Peak elevator speed about {elevator_peak_m_s:.1f} m/s over a {tube_radius_m:.0f} m radial drop.",
+        )
+    )
+    order += 1
+    legs.append(
+        TripLeg(
+            order=order,
+            category="first_mile",
+            description="Transfer into a single-person access shuttle and run through the tube-to-atmosphere access tunnel.",
+            distance_m=access_tunnel_length_m,
+            duration_min=(access_shuttle_boarding_time_s + access_shuttle_motion_s) / 60.0,
+            extra=f"Access shuttle peaks near {access_shuttle_peak_m_s:.1f} m/s before reaching the local transit platform.",
+        )
+    )
+    order += 1
+
+    route_segments = route_segments_for_destination(case, destination)
+    for index, segment in enumerate(route_segments):
+        tier = segment["tier"]
+        legs.append(
+            TripLeg(
+                order=order,
+                category="network",
+                description=(
+                    f"Ride the {tier.name} along the {segment['axis']}-axis for "
+                    f"{int(segment['cell_count'])} lattice cells toward the destination tube."
+                ),
+                distance_m=float(segment["distance_m"]),
+                duration_min=float(segment["duration_min"]),
+                extra=(
+                    f"{int(segment['segment_count'])} contiguous {tier.cell_span}-cell segment(s), "
+                    f"peak speed {float(segment['peak_speed_m_s']) * 3.6:.0f} km/h."
+                ),
+            )
+        )
+        order += 1
+        if index < len(route_segments) - 1:
+            next_tier = route_segments[index + 1]["tier"]
+            legs.append(
+                TripLeg(
+                    order=order,
+                    category="transfer",
+                    description=f"Make the platform transfer from {tier.name} to {next_tier.name}.",
+                    distance_m=0.0,
+                    duration_min=case.transfer_time_min,
+                    extra="Fixed interchange penalty representing platform movement, waiting, and boarding.",
+                )
+            )
+            order += 1
+
+    legs.append(
+        TripLeg(
+            order=order,
+            category="last_mile",
+            description="Take the destination access shuttle from the local transit station back into the destination tube.",
+            distance_m=access_tunnel_length_m,
+            duration_min=(access_shuttle_boarding_time_s + access_shuttle_motion_s) / 60.0,
+            extra="Mirror of the origin-side access tunnel shuttle.",
+        )
+    )
+    order += 1
+    legs.append(
+        TripLeg(
+            order=order,
+            category="last_mile",
+            description="Ride the seated radial elevator outward from the zero-g hub to the destination residential rim.",
+            distance_m=tube_radius_m,
+            duration_min=(elevator_boarding_time_s + elevator_motion_s) / 60.0,
+            extra="Mirror of the origin-side radial elevator trip.",
+        )
+    )
+    order += 1
+    legs.append(
+        TripLeg(
+            order=order,
+            category="last_mile",
+            description="Walk from the destination elevator lobby to the house.",
+            distance_m=average_house_walk_m,
+            duration_min=average_house_walk_m / walk_speed_m_s / 60.0,
+            extra="Average residential walk implied by low-density tube housing and shared elevator cores.",
+        )
+    )
+
+    metadata = {
+        "destination_name": destination_name,
+        "destination_x": destination[0],
+        "destination_y": destination[1],
+        "destination_z": destination[2],
+        "origin_x": central_origin(case)[0],
+        "origin_y": central_origin(case)[1],
+        "origin_z": central_origin(case)[2],
+        "tube_radius_m": tube_radius_m,
+        "elevator_cores_per_tube": elevator_cores_per_tube,
+        "average_house_walk_m": average_house_walk_m,
+        "total_trip_time_min": sum(leg.duration_min for leg in legs),
+    }
+    return legs, metadata
+
+
+def story_legs_to_frame(case_label: str, metadata: dict[str, object], legs: list[TripLeg]) -> pd.DataFrame:
+    return pd.DataFrame(
+        [
+            {
+                "case": case_label,
+                "destination_name": metadata["destination_name"],
+                "origin_x": metadata["origin_x"],
+                "origin_y": metadata["origin_y"],
+                "origin_z": metadata["origin_z"],
+                "destination_x": metadata["destination_x"],
+                "destination_y": metadata["destination_y"],
+                "destination_z": metadata["destination_z"],
+                "order": leg.order,
+                "category": leg.category,
+                "description": leg.description,
+                "distance_m": leg.distance_m,
+                "duration_min": leg.duration_min,
+                "extra": leg.extra,
+            }
+            for leg in legs
+        ]
+    )
+
+
+def story_legs_to_markdown(case_label: str, metadata: dict[str, object], legs: list[TripLeg]) -> str:
+    lines = [
+        f"## {metadata['destination_name']}",
+        "",
+        (
+            f"Origin tube: ({metadata['origin_x']}, {metadata['origin_y']}, {metadata['origin_z']})  "
+            f"Destination tube: ({metadata['destination_x']}, {metadata['destination_y']}, {metadata['destination_z']})"
+        ),
+        "",
+    ]
+    for leg in legs:
+        lines.append(
+            f"{leg.order}. {leg.description} "
+            f"Distance `{leg.distance_m:.0f} m`, time `{leg.duration_min:.2f} min`."
+        )
+        if leg.extra:
+            lines.append(f"   Note: {leg.extra}")
+    lines.extend(
+        [
+            "",
+            f"Total trip time: `{metadata['total_trip_time_min']:.2f} min`",
+            "",
+        ]
+    )
+    return "\n".join(lines)

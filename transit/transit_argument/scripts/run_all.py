@@ -15,6 +15,7 @@ def main() -> None:
         "scripts/compute_thermal_bounds.py",
         "scripts/compute_vacuum_lattice.py",
         "scripts/compute_space_city_mobility.py",
+        "scripts/write_space_city_trip_stories.py",
         "scripts/build_project_summary.py",
     ]:
         subprocess.run([python, str(ROOT / script)], check=True)

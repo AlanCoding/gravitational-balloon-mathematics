@@ -57,6 +57,20 @@ python -m hab_sphere.q_total_sanity --material steel --epsilon 0.8 --T_in_max 30
 
 Default radius scan for this script is `10 km` to `10,000 km` (override with `--R_min_km` and `--R_max_km`).
 
+## Temperature sanity plot
+
+For one material, plot temperature values versus radius:
+
+- outer wall temperature `T_out(R)` at `q_expected`
+- constant inner temperature target line `T_in_max` (room-temperature constraint)
+- inner wall temperature `T_in,surf(R)` at `q_expected` (extra diagnostic)
+- plus a second piecewise plot that uses `qppp_eff(R) = min(q_expected, qppp_max(R))` so
+  inner wall temperature is held at `T_in_max` once the thermal limit is reached
+
+```bash
+python -m hab_sphere.temperature_sanity --material steel --epsilon 0.8 --T_in_max 303 --q_expected 0.023
+```
+
 ## Outputs
 
 By default, each run now writes to a material-specific folder:

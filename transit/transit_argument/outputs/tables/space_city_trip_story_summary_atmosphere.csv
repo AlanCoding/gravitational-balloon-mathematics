@@ -1,0 +1,6 @@
+case,destination_name,origin_x,origin_y,origin_z,destination_x,destination_y,destination_z,tube_radius_m,elevator_cores_per_tube,average_house_walk_m,total_trip_time_min
+gravity_wheels_in_atmosphere,Nearby Neighborhood Tube,50,50,50,51,50,50,250.0,48,54.289167989213325,5.989001812212808
+gravity_wheels_in_atmosphere,Regional Axis Tube,50,50,50,55,50,50,250.0,48,54.289167989213325,7.3682510614620575
+gravity_wheels_in_atmosphere,Mixed Mid-City Tube,50,50,50,58,55,52,250.0,48,54.289167989213325,29.362004815215816
+gravity_wheels_in_atmosphere,Trunk-Line Destination Tube,50,50,50,75,60,54,250.0,48,54.289167989213325,28.023000096211092
+gravity_wheels_in_atmosphere,Far Corner Tube,50,50,50,99,99,99,250.0,48,54.289167989213325,92.66583149904251

@@ -1,0 +1,97 @@
+{
+  "parameters": {
+    "pressure_Pa": 1000.0,
+    "sphere_radii_m": [
+      10000.0,
+      10000.0
+    ],
+    "opening_radius_m": 300.0,
+    "wall_thickness_m": [
+      2.7777777777777777,
+      2.7777777777777777
+    ],
+    "young_Pa": 200000000000.0,
+    "poisson": 0.3,
+    "matched_area_m2": 2379.8807112009804,
+    "free_opening_expansion_mm": 1.89,
+    "free_sphere_normal_inflation_mm": 63.0,
+    "note": "Small test-pressure comparison, not a service-pressure design. Equal uniform shells, no taper. Normal displacement is relative to the freely inflated sphere in the same far-field reference frame."
+  },
+  "cases": [
+    {
+      "mode": "unreinforced",
+      "k": 0,
+      "label": "No added hoop",
+      "description": "Unreinforced seam",
+      "color": "#806046",
+      "opening_expansion_mm": 10.496358949430611,
+      "expansion_ratio": 5.55362907377281,
+      "normal_departure_at_rim_mm": 169.9839303314819,
+      "normal_departure_min_mm": -4.934542593100298,
+      "normal_departure_max_mm": 169.9839303314819,
+      "hoop_force_N": 0.0,
+      "hoop_force_ratio": 0.0,
+      "peak_shell_stress_MPa": 10.612807964691012
+    },
+    {
+      "mode": "elastic",
+      "k": 0.5,
+      "label": "Compliant hoop",
+      "description": "Half the matched stiffness",
+      "color": "#ba6625",
+      "opening_expansion_mm": 3.203220332172441,
+      "expansion_ratio": 1.6948255725780113,
+      "normal_departure_at_rim_mm": 25.937374304717874,
+      "normal_departure_min_mm": -0.7529480881839703,
+      "normal_departure_max_mm": 25.937374304717874,
+      "hoop_force_N": 2541094094.087997,
+      "hoop_force_ratio": 0.8474127862890056,
+      "peak_shell_stress_MPa": 2.801828934428319
+    },
+    {
+      "mode": "elastic",
+      "k": 1.0,
+      "label": "Strain-matched",
+      "description": "Matched stiffness",
+      "color": "#287d5a",
+      "opening_expansion_mm": 1.89,
+      "expansion_ratio": 1.0,
+      "normal_departure_at_rim_mm": 0.0,
+      "normal_departure_min_mm": 0.0,
+      "normal_departure_max_mm": 0.0,
+      "hoop_force_N": 2998649696.1132355,
+      "hoop_force_ratio": 1.0,
+      "peak_shell_stress_MPa": 1.7999999999999998
+    },
+    {
+      "mode": "elastic",
+      "k": 2.0,
+      "label": "Stiffer hoop",
+      "description": "Twice the matched stiffness",
+      "color": "#2f6fa8",
+      "opening_expansion_mm": 1.0384971667180907,
+      "expansion_ratio": 0.5494694003799422,
+      "normal_departure_at_rim_mm": -16.818006215481503,
+      "normal_departure_min_mm": -16.818006215481503,
+      "normal_departure_max_mm": 0.48821771252076374,
+      "hoop_force_N": 3295332500.9456697,
+      "hoop_force_ratio": 1.098938800759884,
+      "peak_shell_stress_MPa": 2.350150459112571
+    },
+    {
+      "mode": "rigid",
+      "k": null,
+      "label": "Rigid limit",
+      "description": "Opening cannot expand",
+      "color": "#704f98",
+      "opening_expansion_mm": 0.0,
+      "expansion_ratio": 0.0,
+      "normal_departure_at_rim_mm": -37.32933174447734,
+      "normal_departure_min_mm": -37.32933174447734,
+      "normal_departure_max_mm": 1.0836505348935517,
+      "hoop_force_N": 3657168351.8536696,
+      "hoop_force_ratio": 1.2196050631035653,
+      "peak_shell_stress_MPa": 3.3914687625099433
+    }
+  ]
+}

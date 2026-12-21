@@ -1,0 +1,382 @@
+[
+  {
+    "radii_m": [
+      10000.0,
+      20000.0
+    ],
+    "opening_m": 100.0,
+    "seat": "elastic_ring",
+    "multiplier": 1.0538489876427324,
+    "base_thickness_m": [
+      2.7777777777777777,
+      5.555555555555555
+    ],
+    "landing_thickness_m": [
+      2.9273582990075897,
+      5.854716598015179
+    ],
+    "transition_extent_m": [
+      684.3809815016884,
+      1368.7619630033769
+    ],
+    "ring_area_m2": 750.0,
+    "matched_ring_area_m2": 1190.4464280133673,
+    "ring_stress_MPa": 165.02101165162773,
+    "ring_bending_stress_MPa": 0.470587590153969,
+    "ring_equivalent_stress_MPa": 165.24216659188897,
+    "ring_width_m": 10.0,
+    "ring_depth_m": 75.0,
+    "ring_rotation_rad": 6.274501202052921e-06,
+    "peak_shell_MPa": [
+      199.99969480426634,
+      189.57882809897012
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.08251050582581386
+  },
+  {
+    "radii_m": [
+      10000.0,
+      20000.0
+    ],
+    "opening_m": 100.0,
+    "seat": "moment",
+    "multiplier": 1.0891647321299054,
+    "base_thickness_m": [
+      2.7777777777777777,
+      5.555555555555555
+    ],
+    "landing_thickness_m": [
+      3.0254575892497373,
+      6.050915178499475
+    ],
+    "transition_extent_m": [
+      695.7537023113553,
+      1391.5074046227105
+    ],
+    "ring_area_m2": 750.0,
+    "matched_ring_area_m2": 1190.4464280133673,
+    "ring_stress_MPa": 164.44378962245727,
+    "ring_bending_stress_MPa": 0.0,
+    "ring_equivalent_stress_MPa": 164.19436059312073,
+    "ring_width_m": 10.0,
+    "ring_depth_m": 75.0,
+    "ring_rotation_rad": 0.0,
+    "peak_shell_MPa": [
+      200.00003964947854,
+      192.45897766925196
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.08222189481122864
+  },
+  {
+    "radii_m": [
+      10000.0,
+      20000.0
+    ],
+    "opening_m": 300.0,
+    "seat": "elastic_ring",
+    "multiplier": 1.3645955156267575,
+    "base_thickness_m": [
+      2.7777777777777777,
+      5.555555555555555
+    ],
+    "landing_thickness_m": [
+      3.7905430989632154,
+      7.581086197926431
+    ],
+    "transition_extent_m": [
+      778.7726855983808,
+      1557.5453711967616
+    ],
+    "ring_area_m2": 2250.0,
+    "matched_ring_area_m2": 3570.6248643413546,
+    "ring_stress_MPa": 155.21116479801486,
+    "ring_bending_stress_MPa": 3.3583152729513994,
+    "ring_equivalent_stress_MPa": 158.32007222693235,
+    "ring_width_m": 30.0,
+    "ring_depth_m": 75.0,
+    "ring_rotation_rad": 0.00013433261091805597,
+    "peak_shell_MPa": [
+      200.000028121924,
+      182.0573395727399
+    ],
+    "peak_distance_m": [
+      0.0,
+      1557.1559848539623
+    ],
+    "radial_motion_m": 0.23281674719702228
+  },
+  {
+    "radii_m": [
+      10000.0,
+      20000.0
+    ],
+    "opening_m": 300.0,
+    "seat": "moment",
+    "multiplier": 1.2785296985043915,
+    "base_thickness_m": [
+      2.7777777777777777,
+      5.555555555555555
+    ],
+    "landing_thickness_m": [
+      3.5514713847344206,
+      7.102942769468841
+    ],
+    "transition_extent_m": [
+      753.8139170627638,
+      1507.6278341255277
+    ],
+    "ring_area_m2": 2250.0,
+    "matched_ring_area_m2": 3570.6248643413546,
+    "ring_stress_MPa": 167.22976107557972,
+    "ring_bending_stress_MPa": 0.0,
+    "ring_equivalent_stress_MPa": 166.98032251992353,
+    "ring_width_m": 30.0,
+    "ring_depth_m": 75.0,
+    "ring_rotation_rad": 0.0,
+    "peak_shell_MPa": [
+      196.01473553275417,
+      199.99999355152536
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.25084464161336956
+  },
+  {
+    "radii_m": [
+      10000.0,
+      20000.0
+    ],
+    "opening_m": 1000.0,
+    "seat": "elastic_ring",
+    "multiplier": 2.6107097000084853,
+    "base_thickness_m": [
+      2.7777777777777777,
+      5.555555555555555
+    ],
+    "landing_thickness_m": [
+      7.251971388912459,
+      14.503942777824918
+    ],
+    "transition_extent_m": [
+      1077.1793825663362,
+      2154.3587651326725
+    ],
+    "ring_area_m2": 7500.0,
+    "matched_ring_area_m2": 11874.94393908904,
+    "ring_stress_MPa": 134.67326073520977,
+    "ring_bending_stress_MPa": 20.76511409020154,
+    "ring_equivalent_stress_MPa": 155.188978928764,
+    "ring_width_m": 100.0,
+    "ring_depth_m": 75.0,
+    "ring_rotation_rad": 0.0027686818786935383,
+    "peak_shell_MPa": [
+      199.99999291697895,
+      185.07636544426768
+    ],
+    "peak_distance_m": [
+      0.0,
+      2152.20440636754
+    ],
+    "radial_motion_m": 0.6733663036760488
+  },
+  {
+    "radii_m": [
+      10000.0,
+      20000.0
+    ],
+    "opening_m": 1000.0,
+    "seat": "moment",
+    "multiplier": 1.550714890571411,
+    "base_thickness_m": [
+      2.7777777777777777,
+      5.555555555555555
+    ],
+    "landing_thickness_m": [
+      4.307541362698363,
+      8.615082725396727
+    ],
+    "transition_extent_m": [
+      830.1846891094405,
+      1660.369378218881
+    ],
+    "ring_area_m2": 7500.0,
+    "matched_ring_area_m2": 11874.94393908904,
+    "ring_stress_MPa": 178.2309424546314,
+    "ring_bending_stress_MPa": 0.0,
+    "ring_equivalent_stress_MPa": 177.9814691956407,
+    "ring_width_m": 100.0,
+    "ring_depth_m": 75.0,
+    "ring_rotation_rad": 0.0,
+    "peak_shell_MPa": [
+      192.85852554067841,
+      199.99998912620848
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.8911547122731569
+  },
+  {
+    "radii_m": [
+      10000.0,
+      10000.0
+    ],
+    "opening_m": 300.0,
+    "seat": "elastic_ring",
+    "multiplier": 1.4550852266005694,
+    "base_thickness_m": [
+      2.7777777777777777,
+      2.7777777777777777
+    ],
+    "landing_thickness_m": [
+      4.041903407223804,
+      4.041903407223804
+    ],
+    "transition_extent_m": [
+      804.1794234844663,
+      804.1794234844663
+    ],
+    "ring_area_m2": 1500.0,
+    "matched_ring_area_m2": 2379.880711200981,
+    "ring_stress_MPa": 157.98824569497862,
+    "ring_bending_stress_MPa": 7.328487184895442e-17,
+    "ring_equivalent_stress_MPa": 157.73884003291468,
+    "ring_width_m": 30.0,
+    "ring_depth_m": 50.0,
+    "ring_rotation_rad": 4.397092310937265e-21,
+    "peak_shell_MPa": [
+      200.0000194244385,
+      200.0000194244385
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.23698236854246793
+  },
+  {
+    "radii_m": [
+      10000.0,
+      10000.0
+    ],
+    "opening_m": 300.0,
+    "seat": "moment",
+    "multiplier": 1.372308112511136,
+    "base_thickness_m": [
+      2.7777777777777777,
+      2.7777777777777777
+    ],
+    "landing_thickness_m": [
+      3.8119669791976,
+      3.8119669791976
+    ],
+    "transition_extent_m": [
+      780.9703686258628,
+      780.9703686258628
+    ],
+    "ring_area_m2": 1500.0,
+    "matched_ring_area_m2": 2379.880711200981,
+    "ring_stress_MPa": 171.99003684601718,
+    "ring_bending_stress_MPa": 0.0,
+    "ring_equivalent_stress_MPa": 171.7405827283445,
+    "ring_width_m": 30.0,
+    "ring_depth_m": 50.0,
+    "ring_rotation_rad": 0.0,
+    "peak_shell_MPa": [
+      199.9999918859657,
+      199.9999918859657
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.25798505526902576
+  },
+  {
+    "radii_m": [
+      10000.0,
+      40000.0
+    ],
+    "opening_m": 300.0,
+    "seat": "elastic_ring",
+    "multiplier": 1.2843416929398497,
+    "base_thickness_m": [
+      2.7777777777777777,
+      11.11111111111111
+    ],
+    "landing_thickness_m": [
+      3.5676158137218046,
+      14.270463254887218
+    ],
+    "transition_extent_m": [
+      755.5253339203714,
+      3022.1013356814856
+    ],
+    "ring_area_m2": 3750.0,
+    "matched_ring_area_m2": 5951.711187050401,
+    "ring_stress_MPa": 152.94110965152396,
+    "ring_bending_stress_MPa": 2.7376746651612724,
+    "ring_equivalent_stress_MPa": 155.4293874856446,
+    "ring_width_m": 30.0,
+    "ring_depth_m": 125.0,
+    "ring_rotation_rad": 6.570419196387053e-05,
+    "peak_shell_MPa": [
+      200.00001555076844,
+      181.61727366974372
+    ],
+    "peak_distance_m": [
+      0.0,
+      3028.1455383528487
+    ],
+    "radial_motion_m": 0.22941166447728592
+  },
+  {
+    "radii_m": [
+      10000.0,
+      40000.0
+    ],
+    "opening_m": 300.0,
+    "seat": "moment",
+    "multiplier": 1.1188939377706526,
+    "base_thickness_m": [
+      2.7777777777777777,
+      11.11111111111111
+    ],
+    "landing_thickness_m": [
+      3.1080387160295904,
+      12.432154864118361
+    ],
+    "transition_extent_m": [
+      705.1852200413268,
+      2820.7408801653073
+    ],
+    "ring_area_m2": 3750.0,
+    "matched_ring_area_m2": 5951.711187050401,
+    "ring_stress_MPa": 166.53701114311525,
+    "ring_bending_stress_MPa": 0.0,
+    "ring_equivalent_stress_MPa": 166.2875749264224,
+    "ring_width_m": 30.0,
+    "ring_depth_m": 125.0,
+    "ring_rotation_rad": 0.0,
+    "peak_shell_MPa": [
+      200.00000001648687,
+      198.31326522759093
+    ],
+    "peak_distance_m": [
+      0.0,
+      0.0
+    ],
+    "radial_motion_m": 0.24980551671467288
+  }
+]

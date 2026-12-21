@@ -1,0 +1,376 @@
+{
+  "structure": {
+    "R_10000_m": {
+      "shell_thickness_m": 2.5,
+      "membrane_N_per_m": 500000000.0,
+      "passage_thrust_N": 3141592653.5897927,
+      "neck_hoop_thickness_m": 0.05,
+      "ideal_ring_tension_N": 49997499937.49687,
+      "ideal_ring_area_m2": 249.98749968748436
+    },
+    "R_20000_m": {
+      "shell_thickness_m": 5.0,
+      "membrane_N_per_m": 1000000000.0,
+      "passage_thrust_N": 3141592653.5897927,
+      "neck_hoop_thickness_m": 0.05,
+      "ideal_ring_tension_N": 99998749992.1874,
+      "ideal_ring_area_m2": 499.99374996093695
+    }
+  },
+  "radiation": [
+    {
+      "name": "Two equal, touching",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "radii": [
+        1,
+        1
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.075602
+        ],
+        [
+          0.075108,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.924398,
+        0.924892
+      ],
+      "retained_fraction": 0.924645,
+      "loss_percent": 7.535499999999995,
+      "ci95_percentage_points": 0.036583430968826956,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    },
+    {
+      "name": "Two equal, gap = one radius",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "radii": [
+        1,
+        1
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.029691
+        ],
+        [
+          0.029313,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.970309,
+        0.970687
+      ],
+      "retained_fraction": 0.970498,
+      "loss_percent": 2.950200000000003,
+      "ci95_percentage_points": 0.023451134327579986,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    },
+    {
+      "name": "Two unequal, 1:2 radii, touching",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "radii": [
+        1,
+        2
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.137615
+        ],
+        [
+          0.034092,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.862385,
+        0.965908
+      ],
+      "retained_fraction": 0.9452034,
+      "loss_percent": 5.479659999999997,
+      "ci95_percentage_points": 0.03149575174626828,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    },
+    {
+      "name": "Three equal, straight chain",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "radii": [
+        1,
+        1,
+        1
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.075602,
+          0.0
+        ],
+        [
+          0.075108,
+          0.0,
+          0.075586
+        ],
+        [
+          0.0,
+          0.075223,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.924398,
+        0.849306,
+        0.924777
+      ],
+      "retained_fraction": 0.8994936666666666,
+      "loss_percent": 10.050633333333337,
+      "ci95_percentage_points": 0.03378663012654248,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    },
+    {
+      "name": "Three equal, triangle",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1.7320508075688772,
+          0
+        ]
+      ],
+      "radii": [
+        1,
+        1,
+        1
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.074692,
+          0.074662
+        ],
+        [
+          0.074158,
+          0.0,
+          0.074473
+        ],
+        [
+          0.074768,
+          0.074503,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.850646,
+        0.851369,
+        0.8507290000000001
+      ],
+      "retained_fraction": 0.8509146666666667,
+      "loss_percent": 14.90853333333333,
+      "ci95_percentage_points": 0.040304703477912554,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    },
+    {
+      "name": "Four equal, straight chain",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "radii": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.075602,
+          0.0,
+          0.0
+        ],
+        [
+          0.075108,
+          0.0,
+          0.075586,
+          0.0
+        ],
+        [
+          0.0,
+          0.075223,
+          0.0,
+          0.075004
+        ],
+        [
+          0.0,
+          0.0,
+          0.075679,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.924398,
+        0.849306,
+        0.849773,
+        0.924321
+      ],
+      "retained_fraction": 0.8869495,
+      "loss_percent": 11.305050000000005,
+      "ci95_percentage_points": 0.030814813748088594,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    },
+    {
+      "name": "Four equal, tetrahedron",
+      "centers": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1.7320508075688772,
+          0
+        ],
+        [
+          1,
+          0.5773502691896257,
+          1.632993161855452
+        ]
+      ],
+      "radii": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "view_factors": [
+        [
+          0.0,
+          0.073798,
+          0.07375,
+          0.07376
+        ],
+        [
+          0.073239,
+          0.0,
+          0.07355,
+          0.073838
+        ],
+        [
+          0.073796,
+          0.073579,
+          0.0,
+          0.073717
+        ],
+        [
+          0.074176,
+          0.073659,
+          0.073562,
+          0.0
+        ]
+      ],
+      "escape_by_sphere": [
+        0.7786919999999999,
+        0.779373,
+        0.7789079999999999,
+        0.7786029999999999
+      ],
+      "retained_fraction": 0.778894,
+      "loss_percent": 22.1106,
+      "ci95_percentage_points": 0.04066917915121394,
+      "samples_per_sphere": 1000000,
+      "seed": 20261220
+    }
+  ]
+}

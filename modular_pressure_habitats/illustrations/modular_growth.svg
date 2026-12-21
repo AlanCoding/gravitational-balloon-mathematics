@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="1090" viewBox="0 0 1150 1090">
+<title>Growth with a prepared rim and pressure cap on the next connection site</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="35" y="42" font-size="30" fill="#253b4a">Grow beside the existing habitat</text>
+<text x="35" y="77" font-size="18" fill="#253b4a">Each new sphere joins the last. Existing spheres keep their size and their exposed exterior.</text>
+<text x="35" y="168" font-size="23" fill="#253b4a">Stage 1</text>
+<text x="35" y="200" font-size="18" fill="#253b4a">Start with A</text>
+<circle cx="300.0" cy="180" r="45.0" fill="#edf6fb" stroke="#28749a" stroke-width="3"/>
+<text x="293.0" y="187" font-size="21" fill="#28749a">A</text>
+<rect x="340.0" y="170" width="11" height="20" fill="#edf6fb"/>
+<path d="M345.0 170 Q368.0 180 345.0 190" fill="#edf6fb" stroke="#25724f" stroke-width="3"/>
+<path d="M340.0 170 H350.0 M340.0 190 H350.0" stroke="#b75b22" stroke-width="4"/>
+<path d="M361.0 180 H376.0" stroke="#7a8a94"/>
+<text x="383.0" y="177" font-size="17" fill="#253b4a">Future connection</text>
+<text x="383.0" y="201" font-size="16" fill="#25724f">rim + pressure cap</text>
+<text x="35" y="353" font-size="23" fill="#253b4a">Stage 2</text>
+<text x="35" y="385" font-size="18" fill="#253b4a">Attach larger B</text>
+<circle cx="300.0" cy="365" r="45.0" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="293.0" y="372" font-size="21" fill="#253b4a">A</text>
+<circle cx="408.0" cy="365" r="62.99999999999999" fill="#edf6fb" stroke="#28749a" stroke-width="3"/>
+<text x="401.0" y="372" font-size="21" fill="#28749a">B</text>
+<rect x="340.0" y="356" width="10" height="18" fill="white"/>
+<path d="M340.0 356 H350.0 M340.0 374 H350.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="466.0" y="355" width="11" height="20" fill="#edf6fb"/>
+<path d="M471.0 355 Q494.0 365 471.0 375" fill="#edf6fb" stroke="#25724f" stroke-width="3"/>
+<path d="M466.0 355 H476.0 M466.0 375 H476.0" stroke="#b75b22" stroke-width="4"/>
+<path d="M487.0 365 H502.0" stroke="#7a8a94"/>
+<text x="509.0" y="362" font-size="17" fill="#253b4a">Future connection</text>
+<text x="509.0" y="386" font-size="16" fill="#25724f">rim + pressure cap</text>
+<text x="35" y="578" font-size="23" fill="#253b4a">Stage 3</text>
+<text x="35" y="610" font-size="18" fill="#253b4a">Attach larger C</text>
+<circle cx="300.0" cy="590" r="45.0" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="293.0" y="597" font-size="21" fill="#253b4a">A</text>
+<circle cx="408.0" cy="590" r="62.99999999999999" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="401.0" y="597" font-size="21" fill="#253b4a">B</text>
+<circle cx="556.5" cy="590" r="85.5" fill="#edf6fb" stroke="#28749a" stroke-width="3"/>
+<text x="549.5" y="597" font-size="21" fill="#28749a">C</text>
+<rect x="340.0" y="581" width="10" height="18" fill="white"/>
+<path d="M340.0 581 H350.0 M340.0 599 H350.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="466.0" y="581" width="10" height="18" fill="white"/>
+<path d="M466.0 581 H476.0 M466.0 599 H476.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="637.0" y="580" width="11" height="20" fill="#edf6fb"/>
+<path d="M642.0 580 Q665.0 590 642.0 600" fill="#edf6fb" stroke="#25724f" stroke-width="3"/>
+<path d="M637.0 580 H647.0 M637.0 600 H647.0" stroke="#b75b22" stroke-width="4"/>
+<path d="M658.0 590 H673.0" stroke="#7a8a94"/>
+<text x="680.0" y="587" font-size="17" fill="#253b4a">Future connection</text>
+<text x="680.0" y="611" font-size="16" fill="#25724f">rim + pressure cap</text>
+<text x="35" y="863" font-size="23" fill="#253b4a">Stage 4</text>
+<text x="35" y="895" font-size="18" fill="#253b4a">Attach larger D</text>
+<circle cx="300.0" cy="875" r="45.0" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="293.0" y="882" font-size="21" fill="#253b4a">A</text>
+<circle cx="408.0" cy="875" r="62.99999999999999" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="401.0" y="882" font-size="21" fill="#253b4a">B</text>
+<circle cx="556.5" cy="875" r="85.5" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="549.5" y="882" font-size="21" fill="#253b4a">C</text>
+<circle cx="754.5" cy="875" r="112.5" fill="#edf6fb" stroke="#28749a" stroke-width="3"/>
+<text x="747.5" y="882" font-size="21" fill="#28749a">D</text>
+<rect x="340.0" y="866" width="10" height="18" fill="white"/>
+<path d="M340.0 866 H350.0 M340.0 884 H350.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="466.0" y="866" width="10" height="18" fill="white"/>
+<path d="M466.0 866 H476.0 M466.0 884 H476.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="637.0" y="866" width="10" height="18" fill="white"/>
+<path d="M637.0 866 H647.0 M637.0 884 H647.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="862.0" y="865" width="11" height="20" fill="#edf6fb"/>
+<path d="M867.0 865 Q890.0 875 867.0 885" fill="#edf6fb" stroke="#25724f" stroke-width="3"/>
+<path d="M862.0 865 H872.0 M862.0 885 H872.0" stroke="#b75b22" stroke-width="4"/>
+<path d="M883.0 875 H898.0" stroke="#7a8a94"/>
+<text x="905.0" y="872" font-size="17" fill="#253b4a">Future connection</text>
+<text x="905.0" y="896" font-size="16" fill="#25724f">rim + pressure cap</text>
+<text x="35" y="1025" font-size="17" fill="#253b4a">Relative radii A:B:C:D = 1:1.4:1.9:2.5. Orange = reinforced rims / collars; green = closed pressure caps.</text>
+<text x="35" y="1057" font-size="17" fill="#253b4a">The cap at each growth site is removed after the next connection is completed. Ports and caps are exaggerated.</text>
+</g></svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="960" viewBox="0 0 1100 960">
+<title>One-time retirement: retain the collar, close the habitat, remove the old shell</title>
+<rect width="1100" height="960" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="30" y="38" font-size="28" fill="#203449">Retire the sphere; keep the collar</text>
+<text x="30" y="69" font-size="16" fill="#203449">Schematic axial sections. Blue = pressurized volume; green = new pressure dome; orange = retained collar.</text>
+<g transform="translate(20,100)">
+<rect x="0" y="0" width="515" height="370" rx="8" fill="#fafbfd" stroke="#dce3e9"/>
+<text x="15" y="29" font-size="20" fill="#203449">1. Prepare the retirement joint</text>
+<path d="M230 140 A85 85 0 1 0 230 210" transform="translate(0,0)" fill="#e8f3fa" stroke="#7a8791" stroke-width="3"/>
+<path d="M230 140 A105 105 0 1 1 230 210" fill="#e8f3fa" stroke="#24658a" stroke-width="3"/>
+<rect x="219" y="136" width="22" height="8" fill="#b55d23"/>
+<rect x="219" y="206" width="22" height="8" fill="#b55d23"/>
+<text x="92" y="170" font-size="18" fill="#203449">old</text>
+<text x="303" y="170" font-size="18" fill="#203449">retained</text>
+<text x="22" y="310" font-size="15" fill="#203449">Reserve a cap seat and access for shell cutting.</text>
+<text x="22" y="340" font-size="15" fill="#203449">No reusable docking mechanism is needed.</text>
+</g>
+<g transform="translate(565,100)">
+<rect x="0" y="0" width="515" height="370" rx="8" fill="#fafbfd" stroke="#dce3e9"/>
+<text x="15" y="29" font-size="20" fill="#203449">2. Build a permanent closure</text>
+<path d="M230 140 A85 85 0 1 0 230 210" transform="translate(0,0)" fill="#e8f3fa" stroke="#7a8791" stroke-width="3"/>
+<path d="M230 140 A105 105 0 1 1 230 210" fill="#e8f3fa" stroke="#24658a" stroke-width="3"/>
+<path d="M230 140 A35 35 0 0 0 230 210" fill="#e8f3fa" stroke="#26724e" stroke-width="4"/>
+<rect x="219" y="136" width="22" height="8" fill="#b55d23"/>
+<rect x="219" y="206" width="22" height="8" fill="#b55d23"/>
+<text x="92" y="170" font-size="18" fill="#203449">old</text>
+<text x="303" y="170" font-size="18" fill="#203449">retained</text>
+<text x="22" y="310" font-size="15" fill="#203449">Dome bulges toward the old sphere.</text>
+<text x="22" y="340" font-size="15" fill="#203449">Build with equal pressure; then transfer the load.</text>
+</g>
+<g transform="translate(20,500)">
+<rect x="0" y="0" width="515" height="370" rx="8" fill="#fafbfd" stroke="#dce3e9"/>
+<text x="15" y="29" font-size="20" fill="#203449">3. Recover gas and unload the old shell</text>
+<path d="M230 140 A85 85 0 1 0 230 210" transform="translate(0,0)" fill="#f1f1f1" stroke="#7a8791" stroke-width="3"/>
+<path d="M230 140 A105 105 0 1 1 230 210" fill="#e8f3fa" stroke="#24658a" stroke-width="3"/>
+<path d="M230 140 A35 35 0 0 0 230 210" fill="#e8f3fa" stroke="#26724e" stroke-width="4"/>
+<rect x="219" y="136" width="22" height="8" fill="#b55d23"/>
+<rect x="219" y="206" width="22" height="8" fill="#b55d23"/>
+<text x="92" y="170" font-size="18" fill="#203449">old</text>
+<text x="303" y="170" font-size="18" fill="#203449">retained</text>
+<text x="70" y="194" font-size="13" fill="#203449">depressurized</text>
+<path d="M205 107 L219 121 M205 121 L219 107" stroke="#b53030" stroke-width="3"/>
+<path d="M205 229 L219 243 M205 243 L219 229" stroke="#b53030" stroke-width="3"/>
+<text x="22" y="310" font-size="15" fill="#203449">Red marks: cut old skin only, outside the collar.</text>
+<text x="22" y="340" font-size="15" fill="#203449">Temporary fixtures control the remaining loads.</text>
+</g>
+<g transform="translate(565,500)">
+<rect x="0" y="0" width="515" height="370" rx="8" fill="#fafbfd" stroke="#dce3e9"/>
+<text x="15" y="29" font-size="20" fill="#203449">4. Separate, then dismantle in sections</text>
+<path d="M212 114 A85 85 0 1 0 212 236" transform="translate(-45,0)" fill="#f1f1f1" stroke="#7a8791" stroke-width="3"/>
+<path d="M230 140 A105 105 0 1 1 230 210" fill="#e8f3fa" stroke="#24658a" stroke-width="3"/>
+<path d="M230 140 A35 35 0 0 0 230 210" fill="#e8f3fa" stroke="#26724e" stroke-width="4"/>
+<path d="M212 114 Q224 129 230 140 M230 210 Q224 221 212 236" fill="none" stroke="#7a8791" stroke-width="3"/>
+<rect x="219" y="136" width="22" height="8" fill="#b55d23"/>
+<rect x="219" y="206" width="22" height="8" fill="#b55d23"/>
+<text x="48" y="170" font-size="18" fill="#203449">old</text>
+<text x="303" y="170" font-size="18" fill="#203449">retained</text>
+<text x="28" y="194" font-size="13" fill="#203449">depressurized</text>
+<text x="22" y="310" font-size="15" fill="#203449">The collar, closure, and a short old-side skirt stay.</text>
+<text x="22" y="340" font-size="15" fill="#203449">Capture and cut retired panels at a work site.</text>
+</g>
+<text x="30" y="920" font-size="16" fill="#203449">The key distinction: sever the retired shell attachment, not the continuous hoop carrying the retained habitat.</text>
+</g></svg>

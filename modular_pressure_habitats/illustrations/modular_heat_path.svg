@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="520" viewBox="0 0 1150 520">
+<title>Heat transport and heat rejection are distinct requirements</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="35" y="42" font-size="29" fill="#253b4a">Heat pipes move heat; the exterior still has to radiate it</text>
+<rect x="30" y="120" width="230" height="105" rx="5" fill="#f4f8fa" stroke="#718694"/>
+<text x="42" y="148" font-size="19" fill="#253b4a">Occupied cylinders</text>
+<text x="42" y="180" font-size="16" fill="#253b4a">Heat from people,</text>
+<text x="42" y="204" font-size="16" fill="#253b4a">equipment, and rotation</text>
+<path d="M268 173 H303 l-8 -6 m8 6 l-8 6" fill="none" stroke="#253b4a" stroke-width="2"/>
+<rect x="315" y="120" width="230" height="105" rx="5" fill="#f4f8fa" stroke="#718694"/>
+<text x="327" y="148" font-size="19" fill="#253b4a">Collection network</text>
+<text x="327" y="180" font-size="16" fill="#253b4a">Air flow / liquid loops</text>
+<text x="327" y="204" font-size="16" fill="#253b4a">gather and move heat</text>
+<path d="M553 173 H588 l-8 -6 m8 6 l-8 6" fill="none" stroke="#253b4a" stroke-width="2"/>
+<rect x="600" y="120" width="230" height="105" rx="5" fill="#f4f8fa" stroke="#718694"/>
+<text x="612" y="148" font-size="19" fill="#253b4a">Shell or heat pipes</text>
+<text x="612" y="180" font-size="16" fill="#253b4a">Conduct or transport heat</text>
+<text x="612" y="204" font-size="16" fill="#253b4a">to emitting surfaces</text>
+<path d="M838 173 H873 l-8 -6 m8 6 l-8 6" fill="none" stroke="#253b4a" stroke-width="2"/>
+<rect x="885" y="120" width="230" height="105" rx="5" fill="#f4f8fa" stroke="#718694"/>
+<text x="897" y="148" font-size="19" fill="#253b4a">Exterior emission</text>
+<text x="897" y="180" font-size="16" fill="#253b4a">Radiating surface</text>
+<text x="897" y="204" font-size="16" fill="#253b4a">with a view of space</text>
+<text x="35" y="295" font-size="19" fill="#253b4a">Neighboring spheres affect the last step: some outgoing radiation reaches another module.</text>
+<text x="35" y="338" font-size="19" fill="#253b4a">Shielding, coatings, sunlight, temperature, and radiator placement determine the usable exterior.</text>
+<text x="35" y="400" font-size="20" fill="#28749a">Fixed population + larger sphere: more emitting area can help.</text>
+<text x="35" y="438" font-size="20" fill="#b75b22">Fixed population density + larger sphere: heat demand grows faster than surface area.</text>
+</g></svg>

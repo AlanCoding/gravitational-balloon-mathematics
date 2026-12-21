@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="790" viewBox="0 0 1150 790">
+<title>A growing chain can retire its oldest end module</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="35" y="42" font-size="29" fill="#253b4a">Growth and renewal can happen at opposite ends</text>
+<text x="35" y="78" font-size="17" fill="#253b4a">Adding at one end leaves the oldest sphere at the other end, where retirement does not break the chain.</text>
+<text x="35" y="150" font-size="22" fill="#253b4a">Before retirement</text>
+<circle cx="190.0" cy="290" r="44.0" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="183.0" y="297" font-size="21" fill="#253b4a">A</text>
+<circle cx="295.6" cy="290" r="61.599999999999994" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="288.6" y="297" font-size="21" fill="#253b4a">B</text>
+<circle cx="440.79999999999995" cy="290" r="83.6" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="433.79999999999995" y="297" font-size="21" fill="#253b4a">C</text>
+<circle cx="634.4" cy="290" r="110.0" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="627.4" y="297" font-size="21" fill="#253b4a">D</text>
+<rect x="229.0" y="281" width="10" height="18" fill="white"/>
+<path d="M229.0 281 H239.0 M229.0 299 H239.0" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="352.2" y="281" width="10" height="18" fill="white"/>
+<path d="M352.2 281 H362.2 M352.2 299 H362.2" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="519.4" y="281" width="10" height="18" fill="white"/>
+<path d="M519.4 281 H529.4 M519.4 299 H529.4" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="739.4" y="280" width="11" height="20" fill="white"/>
+<path d="M744.4 280 Q767.4 290 744.4 300" fill="white" stroke="#25724f" stroke-width="3"/>
+<path d="M739.4 280 H749.4 M739.4 300 H749.4" stroke="#b75b22" stroke-width="4"/>
+<text x="35" y="460" font-size="22" fill="#253b4a">After A is retired</text>
+<circle cx="295.6" cy="605" r="61.599999999999994" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="288.6" y="612" font-size="21" fill="#253b4a">B</text>
+<circle cx="440.79999999999995" cy="605" r="83.6" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="433.79999999999995" y="612" font-size="21" fill="#253b4a">C</text>
+<circle cx="634.4" cy="605" r="110.0" fill="white" stroke="#253b4a" stroke-width="3"/>
+<text x="627.4" y="612" font-size="21" fill="#253b4a">D</text>
+<rect x="352.2" y="596" width="10" height="18" fill="white"/>
+<path d="M352.2 596 H362.2 M352.2 614 H362.2" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="519.4" y="596" width="10" height="18" fill="white"/>
+<path d="M519.4 596 H529.4 M519.4 614 H529.4" fill="none" stroke="#b75b22" stroke-width="4"/>
+<rect x="739.4" y="595" width="11" height="20" fill="white"/>
+<path d="M744.4 595 Q767.4 605 744.4 615" fill="white" stroke="#25724f" stroke-width="3"/>
+<path d="M739.4 595 H749.4 M739.4 615 H749.4" stroke="#b75b22" stroke-width="4"/>
+<rect x="228.0" y="596" width="12" height="18" fill="white"/>
+<path d="M234.0 596 Q214.0 605 234.0 614" fill="none" stroke="#25724f" stroke-width="4"/>
+<path d="M229.0 596 H239.0 M229.0 614 H239.0" stroke="#b75b22" stroke-width="4"/>
+<circle cx="105" cy="605" r="44" fill="#f5f5f5" stroke="#8d969e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="98" y="612" font-size="21" fill="#7d858c">A</text>
+<text x="35" y="680" font-size="17" fill="#253b4a">Recycling</text>
+<text x="250" y="700" font-size="17" fill="#25724f">The closure and collar stay with B.</text>
+<text x="35" y="760" font-size="17" fill="#253b4a">Removing a middle module would require a bypass or a different arrangement; it is not shown here.</text>
+</g></svg>

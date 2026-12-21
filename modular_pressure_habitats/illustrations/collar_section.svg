@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<title>Internal collar and the modeled shell transition</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#172f42;font-size:18px}.small{font-size:15px}.title{font-size:26px;font-weight:600}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="#172f42"/></marker></defs>
+<text x="35" y="40" class="title">Internal collar: geometry used in the model</text>
+<text x="35" y="72" class="small">Axial section; dimensions exaggerated. The orange block is a section through one annular hoop.</text>
+<path d="M245 115 Q290 185 310 275 M455 115 Q410 185 390 275" fill="none" stroke="#24658a" stroke-width="4"/>
+<path d="M240 120 Q266 200 275 285 M460 120 Q434 200 425 285" fill="none" stroke="#24658a" stroke-width="11" opacity=".35"/>
+<rect x="250" y="265" width="200" height="65" rx="3" fill="#f8e7d8" stroke="#b55d23" stroke-width="3"/>
+<text x="313" y="155" class="">vacuum</text>
+<text x="68" y="230" class="">sphere 1</text>
+<text x="490" y="230" class="">sphere 2</text>
+<text x="70" y="260" class="small">atmosphere</text>
+<text x="490" y="260" class="small">atmosphere</text>
+<text x="260" y="306" class="">internal collar</text>
+<line x1="250" y1="365" x2="450" y2="365" stroke="#172f42" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="324" y="390" class="">depth h</text>
+<line x1="480" y1="265" x2="480" y2="330" stroke="#172f42" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="490" y="302" class="">width w</text>
+<line x1="40" y1="455" x2="620" y2="455" stroke="#777" stroke-dasharray="6 5"/>
+<text x="40" y="480" class="small">axis of the shared opening</text>
+<line x1="190" y1="455" x2="190" y2="298" stroke="#172f42" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="150" y="385" class="">a</text>
+<text x="655" y="135" class="">Collar section</text>
+<text x="655" y="168" class="">A = w h</text>
+<text x="655" y="213" class="">Baseline choice: w = 0.1 a</text>
+<text x="655" y="246" class="">h = A / (0.1 a)</text>
+<text x="655" y="295" class="small">Most of the collar lies inside the two lobes.</text>
+<text x="655" y="320" class="small">A small exposed web closes the vacuum-side gap.</text>
+<text x="655" y="365" class="">Shell landing thickness: t = λ t₀</text>
+<text x="655" y="405" class="">Plateau length: L = √(R λ t₀)</text>
+<text x="655" y="445" class="">Cosine taper back to t₀ over the next 3L.</text>
+<text x="35" y="535" class="title">Boundary model</text>
+<text x="35" y="575" class="">Hoop expansion is solved together with both shells. Axial force is pπa²; lobe separation is free.</text>
+<text x="35" y="610" class="">Main case: collar angle is solved from its section stiffness EI/a² and the moments from both shells.</text>
+<text x="35" y="645" class="small">Centerline loading; local fillet stresses and the collar’s three-dimensional stress field are not resolved.</text>
+</svg>

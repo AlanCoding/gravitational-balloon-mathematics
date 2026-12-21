@@ -1,0 +1,63 @@
+{
+  "pressure_Pa": 100000.0,
+  "seat_radius_m": 300.0,
+  "old_sphere_radius_m": 10000.0,
+  "retained_sphere_radius_m": 20000.0,
+  "nominal_stress_Pa": 180000000.0,
+  "density_kg_m3": 7850.0,
+  "cap_estimates": [
+    {
+      "name": "hemisphere",
+      "base_radius_m": 300.0,
+      "rise_m": 300.0,
+      "curvature_radius_m": 300.0,
+      "membrane_thickness_m": 0.08333333333333333,
+      "surface_area_m2": 565486.6776461628,
+      "membrane_mass_kg": 369922534.96019816,
+      "axial_thrust_N": 28274333882.308136,
+      "inward_edge_load_N_per_m": 0.0,
+      "net_ideal_ring_tension_N": 299966248101.34894
+    },
+    {
+      "name": "shallow_30_m",
+      "base_radius_m": 300.0,
+      "rise_m": 30.0,
+      "curvature_radius_m": 1515.0,
+      "membrane_thickness_m": 0.42083333333333334,
+      "surface_area_m2": 285570.7722113122,
+      "membrane_mass_kg": 943394944.7822454,
+      "axial_thrust_N": 28274333882.308136,
+      "inward_edge_load_N_per_m": 74250000.0,
+      "net_ideal_ring_tension_N": 277691248101.34894
+    },
+    {
+      "name": "uniform_membrane_strain_match",
+      "base_radius_m": 300.0,
+      "rise_m": 40.25486496792212,
+      "curvature_radius_m": 1138.0047383911883,
+      "membrane_thickness_m": 0.3161124273308857,
+      "surface_area_m2": 287834.1456874651,
+      "membrane_mass_kg": 714255411.1265144,
+      "axial_thrust_N": 28274333882.308136,
+      "inward_edge_load_N_per_m": 54887493.67116331,
+      "net_ideal_ring_tension_N": 283499999999.99994
+    },
+    {
+      "name": "original_curvature",
+      "base_radius_m": 300.0,
+      "rise_m": 2.2501265767402834,
+      "curvature_radius_m": 20000.000000000004,
+      "membrane_thickness_m": 5.555555555555557,
+      "surface_area_m2": 282759.244925377,
+      "membrane_mass_kg": 12331444848.1345,
+      "axial_thrust_N": 28274333882.308136,
+      "inward_edge_load_N_per_m": 999887493.6711631,
+      "net_ideal_ring_tension_N": 0.0
+    }
+  ],
+  "collar_mass_kg": 33293028146.41783,
+  "old_shell_mass_kg": 27401669256310.977,
+  "collar_to_old_shell_mass_percent": 0.12149999999999998,
+  "collar_hoop_strain_energy_J": 255428625349.5685,
+  "old_free_radial_pressure_contraction_m": 6.299999999999999
+}
